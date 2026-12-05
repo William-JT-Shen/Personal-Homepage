@@ -7,7 +7,7 @@ title = "dsh-plugin-test-button：写 Harness 插件，点一下就知道哪里�
 date = "2026/11/23"
 content = "介绍了一款Harness插件测试工具，在会话头部添加「测试插件」按钮，一键完成静态检查与运行测试，并生成报告，简化插件调试流程。"
 link = "https://mp.weixin.qq.com/s/PQHanIfDSlswFj7oGeLuhA"
-image = "/wechat_images/paper_reading_note.webp"
+image = "/wechat_images/dsh_plugin_test_button.webp"
 
 [[items]]
 title = "AI Agent of Paper Reading Note：把论文转换成通俗易懂的读书笔记"
