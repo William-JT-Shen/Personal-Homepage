@@ -3,6 +3,13 @@ title = "Coding & Work with AI 实践"
 description = "业余码农掉发地、、"
 
 [[items]]
+title = "dsh-plugin-test-button：写 Harness 插件，点一下就知道哪里错了"
+date = "2026/11/23"
+content = "介绍了一款Harness插件测试工具，在会话头部添加「测试插件」按钮，一键完成静态检查与运行测试，并生成报告，简化插件调试流程。"
+link = "https://mp.weixin.qq.com/s/PQHanIfDSlswFj7oGeLuhA"
+image = "/wechat_images/paper_reading_note.webp"
+
+[[items]]
 title = "AI Agent of Paper Reading Note：把论文转换成通俗易懂的读书笔记"
 date = "2026/10/23"
 content = "介绍开源论文精读工具Paper Reading Note，核心是把论文转化为可复核、可比较、可行动的结构化笔记，强调证据定位、公式推导链与批判性局限分析，并配质量自检脚本"
